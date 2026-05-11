@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/users.json
+data/user_activity.json
+src/data/users.json
+src/data/user_activity.json
